@@ -1,0 +1,39 @@
+independent references 960 max PG 9.718947868719852e-10 distinct timed batches 265 distinct samples 8480
+formal search and test disjoint, no missing records; tested batches including reused results 300
+unique call seconds 1599.6572349000012
+complete setting counts {'AA-KKT': 12, 'Cvxpylayers': 10, 'LQP': 6, 'QPTH': 6, 'SCQPTH': 10}
+first place {'AA-KKT': 8, 'LQP': 3, 'SCQPTH': 1}
+Cvxpylayers joint faster 10 of 10 paired wins 57 of 57
+LQP joint faster 3 of 6 paired wins 23 of 46
+QPTH joint faster 6 of 6 paired wins 45 of 45
+SCQPTH joint faster 8 of 10 paired wins 49 of 55
+method             AA-KKT  Cvxpylayers      LQP    QPTH   SCQPTH
+mode   target n                                                 
+paper  3      100  0.2158          NaN   0.6408     NaN   0.2121
+              250  1.5896       3.8627      NaN     NaN   1.9362
+              500  5.7652      37.4757  27.9376  6.7418      NaN
+       5      100  0.2158          NaN      NaN  0.3513   0.6357
+              250  1.5896       4.0702  15.4425     NaN   6.4157
+              500  5.7652      41.1948      NaN  8.4448  36.4220
+script 3      100  0.0608       0.4487   0.0260  0.3276   0.0569
+              250  0.3138       3.6579      NaN     NaN   0.3601
+              500  1.1504      31.4549      NaN     NaN   1.3835
+       5      100  0.0608       0.4334   0.0393     NaN   0.0758
+              250  0.3138       3.7096   0.2066  2.3690   0.5343
+              500  1.1504      31.9782      NaN  9.6445      NaN
+passed batches of 5
+method             AA-KKT  Cvxpylayers  LQP  QPTH  SCQPTH
+mode   target n                                          
+paper  3      100       5            4    5     4       5
+              250       5            5    4     2       5
+              500       5            5    5     5       3
+       5      100       5            3    4     5       5
+              250       5            5    5     3       5
+              500       5            5    0     5       5
+script 3      100       5            5    5     5       5
+              250       5            5    4     2       5
+              500       5            5    2     3       5
+       5      100       5            5    5     1       5
+              250       5            5    5     5       5
+              500       5            5    2     5       2
+DONE

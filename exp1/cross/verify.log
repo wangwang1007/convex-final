@@ -1,0 +1,15 @@
+iteration = 0
+|| primal_error|| = 0.003285
+|| dual_error|| = 0.002828
+iteration = 30
+|| primal_error|| = 0.000002
+|| dual_error|| = 0.000003
+script all 32 samples match; steps 31 pooled x relative error 0.0013597634627818967 maximum PG 0.0012849540258163712 reference maximum PG 4.610153744215653e-10
+iteration = 0
+|| primal_error|| = 0.000000
+|| dual_error|| = 0.006618
+iteration = 30
+|| primal_error|| = 0.000000
+|| dual_error|| = 0.002555
+paper all 32 samples match; steps 31 pooled x relative error 0.9866935134024893 maximum PG 1.2343019677094413 reference maximum PG 9.556919700060007e-10
+DONE

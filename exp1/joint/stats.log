@@ -1,0 +1,46 @@
+Matched previous iteration counts SCQPTH 320 320
+Matched previous iteration counts AA 320 320
+Max absolute difference vs previous batch error SCQPTH [('x', 1.207801220148852e-15), ('dp', 5.967448757360216e-16), ('dQ', 1.8637869025894815e-14)]
+Max absolute difference vs previous batch error KKT [('x', 2.481541837659083e-24), ('dp', 9.936712910829648e-17), ('dQ', 9.442045669633137e-17)]
+  mode  exp method        x_rel   dp_rel   dQ_rel  mask_misses  accepted       pg_max  converged  forward_sum  total_sum
+ paper    3     AA 1.302795e-03 0.043217 0.042209           29         0 4.037615e-03       2560   358.346853 417.005509
+ paper    3 AA-KKT 3.962572e-09 0.000046 0.000029            0      2479 2.764899e-12       2560   369.432541 428.056347
+ paper    3    KKT 3.962572e-09 0.000046 0.000029            0      2455 2.764899e-12       2560   420.722953 478.902976
+ paper    3 SCQPTH 1.700741e-03 0.035422 0.039036           35         0 2.924910e-03       2560   409.575943 468.282801
+ paper    5     AA 3.493081e-05 0.000046 0.000064            0         0 4.050685e-05       2560   438.448211 496.571696
+ paper    5 AA-KKT 3.962572e-09 0.000046 0.000029            0      2409 2.764899e-12       2560   449.608991 507.740114
+ paper    5    KKT 3.962571e-09 0.000046 0.000029            0      2234 2.764899e-12       2560   753.122172 811.744013
+ paper    5 SCQPTH 1.376190e-04 0.000046 0.000279            0         0 1.058362e-04       2560   742.397359 800.885012
+script    3     AA 1.249633e-03 0.009070 0.009160          106         0 3.779596e-03       2560    38.415001  93.448404
+script    3 AA-KKT 4.170524e-10 0.000039 0.000027            0      2558 6.883383e-15       2560    41.349972  96.080317
+script    3    KKT 4.170524e-10 0.000039 0.000027            0      2557 6.883383e-15       2560    43.748832  98.948794
+script    3 SCQPTH 4.017618e-03 0.180182 0.217979          448         0 3.518778e-03       2560    40.311533  94.970074
+script    5     AA 9.290582e-07 0.000039 0.000027            0         0 5.286922e-06       2560    60.885923 116.074673
+script    5 AA-KKT 4.170524e-10 0.000039 0.000027            0      2556 6.883383e-15       2560    63.805834 119.744760
+script    5    KKT 4.170524e-10 0.000039 0.000027            0      2520 6.883383e-15       2560    81.538110 137.632813
+script    5 SCQPTH 1.959670e-05 0.000122 0.000073            1         0 3.827562e-05       2560    78.651751 134.029083
+ exp method        x_rel   dp_rel   dQ_rel  mask_misses  accepted       pg_max  converged  forward_sum  total_sum
+   3     AA 1.302779e-03 0.043186 0.042209          135         0 4.037615e-03       5120   396.761854 510.453913
+   3 AA-KKT 3.961934e-09 0.000046 0.000029            0      5037 2.764899e-12       5120   410.782513 524.136664
+   3    KKT 3.961934e-09 0.000046 0.000029            0      5012 2.764899e-12       5120   464.471785 577.851770
+   3 SCQPTH 1.702008e-03 0.036078 0.039037          483         0 3.518778e-03       5120   449.887475 563.252875
+   5     AA 3.492512e-05 0.000046 0.000064            0         0 4.050685e-05       5120   499.334133 612.646369
+   5 AA-KKT 3.961934e-09 0.000046 0.000029            0      4965 2.764899e-12       5120   513.414825 627.484874
+   5    KKT 3.961933e-09 0.000046 0.000029            0      4754 2.764899e-12       5120   834.660282 949.376826
+   5 SCQPTH 1.375970e-04 0.000046 0.000279            1         0 1.058362e-04       5120   821.049109 934.914095
+method        x_rel   dp_rel   dQ_rel  mask_misses  accepted       pg_max  converged  forward_sum   total_sum
+    AA 9.215345e-04 0.030537 0.029847          135         0 4.037615e-03      10240   896.095987 1123.100282
+AA-KKT 3.961934e-09 0.000046 0.000029            0     10002 2.764899e-12      10240   924.197338 1151.621537
+   KKT 3.961934e-09 0.000046 0.000029            0      9766 2.764899e-12      10240  1299.132066 1527.228596
+SCQPTH 1.207428e-03 0.025511 0.027604          484         0 3.518778e-03      10240  1270.936585 1498.166970
+AA iterations faster 0 CI above 1 0 CI below 1 0 paired wins 0
+AA forward faster 0 CI above 1 0 CI below 1 32 paired wins 0
+AA total faster 1 CI above 1 0 CI below 1 29 paired wins 13
+KKT iterations faster 27 CI above 1 19 CI below 1 0 paired wins 240
+KKT forward faster 25 CI above 1 13 CI below 1 1 paired wins 228
+KKT total faster 25 CI above 1 12 CI below 1 1 paired wins 224
+SCQPTH iterations faster 27 CI above 1 19 CI below 1 0 paired wins 240
+SCQPTH forward faster 20 CI above 1 12 CI below 1 9 paired wins 171
+SCQPTH total faster 20 CI above 1 11 CI below 1 9 paired wins 175
+joint status {'accepted': 10002, 'residual': 238}
+verified 1280 batches 40960 records

@@ -1,0 +1,74 @@
+D:\�ĵ�\ChatGPT\convex project\exp1\kkt\stats.py:62: FutureWarning: In a future version of pandas, a length 1 tuple will be returned when iterating over a groupby with a grouper equal to a list of length 1. Don't supply a list with a single grouper to avoid this warning.
+  for key,g in d.groupby(cols):
+Recomputed PG increases >1e-13: 10 max 7.867040352493859e-13
+Counts {'accepted': 9766, 'residual': 474} 10240 0
+Reference ranges 1.000000e-10    10236
+1.000000e-12        4
+Name: ref_tol, dtype: int64 2.087556017372344e-09 1.321524813191477e-09 1.3215247784970072e-09
+Costs {'iterations': 106320.0, 'base_forward': 1185.6817037000017, 'polish_time': 26.693631299999442, 'kkt_forward': 1212.375335000001, 'base_backward': 214.90827110000052, 'kkt_backward': 215.09766420000096, 'base_total': 1400.589974800002, 'kkt_total': 1427.472999200002}
+Fallback status
+residual    2.195133e-12
+Name: base_pg, dtype: float64
+all all 9766 2.25 mask 484.0 0.0
+x_pooled 0.001207 3.962e-09
+dp_pooled 0.02551 4.56e-05
+dQ_pooled 0.0276 2.853e-05
+x_rel_median 1.123e-06 1.7e-10
+dp_rel_median 1.693e-05 1.684e-05
+dQ_rel_median 2.674e-05 1.68e-05
+pg_max 0.003519 2.765e-12
+dp_rel_max 4.161 0.0005373
+all 3.0 5012 3.29 mask 483.0 0.0
+x_pooled 0.001702 3.962e-09
+dp_pooled 0.03608 4.56e-05
+dQ_pooled 0.03904 2.853e-05
+x_rel_median 3.922e-05 1.7e-10
+dp_rel_median 1.705e-05 1.684e-05
+dQ_rel_median 6.896e-05 1.68e-05
+pg_max 0.003519 2.765e-12
+dp_rel_max 4.161 0.0005373
+all 5.0 4754 1.68 mask 1.0 0.0
+x_pooled 0.0001376 3.962e-09
+dp_pooled 4.582e-05 4.56e-05
+dQ_pooled 0.0002787 2.853e-05
+x_rel_median 6.258e-09 1.7e-10
+dp_rel_median 1.684e-05 1.684e-05
+dQ_rel_median 1.865e-05 1.68e-05
+pg_max 0.0001058 2.765e-12
+dp_rel_max 0.04604 0.0005373
+paper 3 2455 2.67 mask 35 0
+x_pooled 0.001701 3.963e-09
+dp_pooled 0.03542 4.561e-05
+dQ_pooled 0.03904 2.853e-05
+x_rel_median 1.604e-06 7.101e-10
+dp_rel_median 1.168e-05 1.16e-05
+dQ_rel_median 1.811e-05 1.157e-05
+pg_max 0.002925 2.765e-12
+dp_rel_max 0.7997 0.0001899
+paper 5 2234 1.45 mask 0 0
+x_pooled 0.0001376 3.963e-09
+dp_pooled 4.561e-05 4.561e-05
+dQ_pooled 0.0002787 2.853e-05
+x_rel_median 1.109e-09 7.101e-10
+dp_rel_median 1.16e-05 1.16e-05
+dQ_rel_median 1.199e-05 1.157e-05
+pg_max 0.0001058 2.765e-12
+dp_rel_max 0.0001899 0.0001899
+script 3 2557 8.88 mask 448 0
+x_pooled 0.004018 4.171e-10
+dp_pooled 0.1802 3.894e-05
+dQ_pooled 0.218 2.686e-05
+x_rel_median 0.0003014 9.589e-11
+dp_rel_median 9.837e-05 7.759e-05
+dQ_rel_median 0.0003629 7.777e-05
+pg_max 0.003519 6.883e-15
+dp_rel_max 4.161 0.0005373
+script 5 2520 3.65 mask 1 0
+x_pooled 1.96e-05 4.171e-10
+dp_pooled 0.0001217 3.894e-05
+dQ_pooled 7.289e-05 2.686e-05
+x_rel_median 1.069e-06 9.589e-11
+dp_rel_median 7.759e-05 7.759e-05
+dQ_rel_median 9.55e-05 7.777e-05
+pg_max 3.828e-05 6.883e-15
+dp_rel_max 0.04604 0.0005373
