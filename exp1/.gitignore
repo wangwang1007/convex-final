@@ -1,0 +1,30 @@
+# Local distributions and tool environments
+/*.zip
+**/.venv/
+**/__pycache__/
+*.py[cod]
+*.err
+*.tmp
+*.tmp.npz
+.env
+.env.*
+
+# Solver checkpoints duplicate the consolidated results.
+/*/parts/
+/equal/checks/
+/kkt/reference/
+/equal/reference/
+/kkt/fragment.bin
+
+.venv/
+.python/
+.tools/
+pilot/
+*.log
+!cross/verify.log
+!*/stats.log
+!joint/verify.log
+!kkt/verify.log
+!aa/replay.log
+!aa/progress.log
+__pycache__/

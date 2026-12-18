@@ -1,0 +1,27 @@
+SCQPTH matching iteration counts 320 of 320
+SCQPTH x_rel max abs deviation from ablation 0.0
+SCQPTH dp_rel max abs deviation from ablation 0.0
+SCQPTH dQ_rel max abs deviation from ablation 0.0
+AA-KKT matching iteration counts 320 of 320
+AA-KKT x_rel max abs deviation from ablation 0.0
+AA-KKT dp_rel max abs deviation from ablation 0.0
+AA-KKT dQ_rel max abs deviation from ablation 0.0
+LQP reached 10000 steps 17
+warnings {'QPTH': 1}
+finite samples 48640 batches 1520
+full method   total_sum        x_rel   dp_rel   dQ_rel       pg_max
+AA-KKT 1085.458016 3.961934e-09 0.000046 0.000029 2.764899e-12
+   LQP 2579.343404 6.125826e-01 3.943926 1.063554 1.408174e+00
+  QPTH 2422.493858 2.582363e-04 0.042592 0.031052 1.907245e-02
+SCQPTH 1384.908055 1.207428e-03 0.025511 0.027604 3.518778e-03
+common500      method   total_sum        x_rel   dp_rel   dQ_rel       pg_max
+     AA-KKT  179.468717 2.305923e-09 0.000059 0.000033 9.461321e-13
+Cvxpylayers 1497.308330 1.783112e-03 0.091260 0.106464 1.051090e-01
+        LQP  101.991799 4.666380e-01 3.419558 1.569883 1.124853e+00
+       QPTH  300.518356 3.834550e-04 0.054530 0.041318 1.907245e-02
+     SCQPTH  245.446217 8.113062e-04 0.022497 0.026592 3.518778e-03
+Cvxpylayers settings 24 faster 24 CI above/below 22 0 lower errors 24 21 22 faster and lower 21
+LQP settings 32 faster 7 CI above/below 3 22 lower errors 32 26 32 faster and lower 5
+QPTH settings 32 faster 20 CI above/below 19 9 lower errors 32 32 32 faster and lower 20
+SCQPTH settings 32 faster 19 CI above/below 12 9 lower errors 32 16 30 faster and lower 6
+fastest {'LQP': 22, 'QPTH': 6, 'AA-KKT': 4}

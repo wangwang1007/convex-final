@@ -1,0 +1,8 @@
+PASS exact original x,dQ,dp and replay iteration counts script 100 3
+PASS exact original x,dQ,dp and replay iteration counts script 100 5
+PASS exact original x,dQ,dp and replay iteration counts script 250 3
+PASS exact original x,dQ,dp and replay iteration counts script 250 5
+PASS exact original x,dQ,dp and replay iteration counts paper 100 3
+PASS exact original x,dQ,dp and replay iteration counts paper 100 5
+PASS exact original x,dQ,dp and replay iteration counts paper 250 3
+PASS exact original x,dQ,dp and replay iteration counts paper 250 5

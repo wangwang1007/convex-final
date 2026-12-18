@@ -1,0 +1,13 @@
+all four layers exactly equal to benchmark x,dQ,dp script 10 5 3
+all four layers exactly equal to benchmark x,dQ,dp script 10 5 5
+all four layers exactly equal to benchmark x,dQ,dp script 25 1 3
+all four layers exactly equal to benchmark x,dQ,dp script 25 1 5
+all four layers exactly equal to benchmark x,dQ,dp paper 50 5 3
+all four layers exactly equal to benchmark x,dQ,dp paper 50 5 5
+all four layers exactly equal to benchmark x,dQ,dp script 100 0 3
+all four layers exactly equal to benchmark x,dQ,dp script 100 0 5
+all four layers exactly equal to benchmark x,dQ,dp paper 100 0 3
+all four layers exactly equal to benchmark x,dQ,dp paper 100 0 5
+directional checks 8 {'reference': 2.0402188877850098e-07, 'SCQPTH': 3.017129885213538, 'AA': 2.500472273286705, 'KKT': 8.238603767532018e-06, 'AA-KKT': 8.238603767532018e-06}
+reference maxima station, violation, pg and minimum margin [1.32152478e-09 2.79533063e-10 1.32152481e-09] 2.087556017372344e-09
+DONE
