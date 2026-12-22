@@ -1,0 +1,881 @@
+n,m,exp,seed,solver,status,warnings
+10,10,3,0,SCQPTH,ok,
+10,10,3,0,QPTH,ok,"torch.lu is deprecated in favor of torch.linalg.lu_factor / torch.linalg.lu_factor_ex and will be removed in a future PyTorch release. LU, pivots = torch.lu(A,  | torch.lu_solve is deprecated in favor of torch.linalg.lu_solveand will be removed in a future PyTorch release. Note that torch.linalg.lu_solve has its arguments"
+10,10,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,3,1,SCQPTH,ok,
+10,10,3,1,QPTH,ok,
+10,10,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,3,2,SCQPTH,ok,
+10,10,3,2,QPTH,ok,
+10,10,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,3,3,SCQPTH,ok,
+10,10,3,3,QPTH,ok,
+10,10,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,3,4,SCQPTH,ok,
+10,10,3,4,QPTH,ok,
+10,10,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,3,5,SCQPTH,ok,
+10,10,3,5,QPTH,ok,
+10,10,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,3,6,SCQPTH,ok,
+10,10,3,6,QPTH,ok,
+10,10,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,3,7,SCQPTH,ok,
+10,10,3,7,QPTH,ok,
+10,10,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,3,8,SCQPTH,ok,
+10,10,3,8,QPTH,ok,
+10,10,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,3,9,SCQPTH,ok,
+10,10,3,9,QPTH,ok,
+10,10,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,0,SCQPTH,ok,
+10,10,5,0,QPTH,ok,
+10,10,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,1,SCQPTH,ok,
+10,10,5,1,QPTH,ok,
+10,10,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,2,SCQPTH,ok,
+10,10,5,2,QPTH,ok,
+10,10,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,3,SCQPTH,ok,
+10,10,5,3,QPTH,ok,
+10,10,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,4,SCQPTH,ok,
+10,10,5,4,QPTH,ok,
+10,10,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,5,SCQPTH,ok,
+10,10,5,5,QPTH,ok,
+10,10,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,6,SCQPTH,ok,
+10,10,5,6,QPTH,ok,
+10,10,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,7,SCQPTH,ok,
+10,10,5,7,QPTH,ok,
+10,10,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,8,SCQPTH,ok,
+10,10,5,8,QPTH,ok,
+10,10,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,10,5,9,SCQPTH,ok,
+10,10,5,9,QPTH,ok,
+10,10,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,0,SCQPTH,ok,
+10,20,3,0,QPTH,ok,
+10,20,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,1,SCQPTH,ok,
+10,20,3,1,QPTH,ok,
+10,20,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,2,SCQPTH,ok,
+10,20,3,2,QPTH,ok,
+10,20,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,3,SCQPTH,ok,
+10,20,3,3,QPTH,ok,
+10,20,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,4,SCQPTH,ok,
+10,20,3,4,QPTH,ok,
+10,20,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,5,SCQPTH,ok,
+10,20,3,5,QPTH,ok,
+10,20,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,6,SCQPTH,ok,
+10,20,3,6,QPTH,ok,
+10,20,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,7,SCQPTH,ok,
+10,20,3,7,QPTH,ok,
+10,20,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,8,SCQPTH,ok,
+10,20,3,8,QPTH,ok,
+10,20,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,3,9,SCQPTH,ok,
+10,20,3,9,QPTH,ok,
+10,20,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,0,SCQPTH,ok,
+10,20,5,0,QPTH,ok,
+10,20,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,1,SCQPTH,ok,
+10,20,5,1,QPTH,ok,
+10,20,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,2,SCQPTH,ok,
+10,20,5,2,QPTH,ok,
+10,20,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,3,SCQPTH,ok,
+10,20,5,3,QPTH,ok,
+10,20,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,4,SCQPTH,ok,
+10,20,5,4,QPTH,ok,
+10,20,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,5,SCQPTH,ok,
+10,20,5,5,QPTH,ok,
+10,20,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,6,SCQPTH,ok,
+10,20,5,6,QPTH,ok,
+10,20,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,7,SCQPTH,ok,
+10,20,5,7,QPTH,ok,
+10,20,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,8,SCQPTH,ok,
+10,20,5,8,QPTH,ok,
+10,20,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+10,20,5,9,SCQPTH,ok,
+10,20,5,9,QPTH,ok,
+10,20,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,0,SCQPTH,ok,
+25,25,3,0,QPTH,ok,
+25,25,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,1,SCQPTH,ok,
+25,25,3,1,QPTH,ok,
+25,25,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,2,SCQPTH,ok,
+25,25,3,2,QPTH,ok,
+25,25,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,3,SCQPTH,ok,
+25,25,3,3,QPTH,ok,
+25,25,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,4,SCQPTH,ok,
+25,25,3,4,QPTH,ok,
+25,25,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,5,SCQPTH,ok,
+25,25,3,5,QPTH,ok,
+25,25,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,6,SCQPTH,ok,
+25,25,3,6,QPTH,ok,
+25,25,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,7,SCQPTH,ok,
+25,25,3,7,QPTH,ok,
+25,25,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,8,SCQPTH,ok,
+25,25,3,8,QPTH,ok,
+25,25,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,3,9,SCQPTH,ok,
+25,25,3,9,QPTH,ok,
+25,25,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,0,SCQPTH,ok,
+25,25,5,0,QPTH,ok,
+25,25,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,1,SCQPTH,ok,
+25,25,5,1,QPTH,ok,
+25,25,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,2,SCQPTH,ok,
+25,25,5,2,QPTH,ok,
+25,25,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,3,SCQPTH,ok,
+25,25,5,3,QPTH,ok,
+25,25,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,4,SCQPTH,ok,
+25,25,5,4,QPTH,ok,
+25,25,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,5,SCQPTH,ok,
+25,25,5,5,QPTH,ok,
+25,25,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,6,SCQPTH,ok,
+25,25,5,6,QPTH,ok,
+25,25,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,7,SCQPTH,ok,
+25,25,5,7,QPTH,ok,
+25,25,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,8,SCQPTH,ok,
+25,25,5,8,QPTH,ok,
+25,25,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,25,5,9,SCQPTH,ok,
+25,25,5,9,QPTH,ok,
+25,25,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,0,SCQPTH,ok,
+25,50,3,0,QPTH,ok,
+25,50,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,1,SCQPTH,ok,
+25,50,3,1,QPTH,ok,
+25,50,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,2,SCQPTH,ok,
+25,50,3,2,QPTH,ok,
+25,50,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,3,SCQPTH,ok,
+25,50,3,3,QPTH,ok,
+25,50,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,4,SCQPTH,ok,
+25,50,3,4,QPTH,ok,
+25,50,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,5,SCQPTH,ok,
+25,50,3,5,QPTH,ok,
+25,50,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,6,SCQPTH,ok,
+25,50,3,6,QPTH,ok,
+25,50,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,7,SCQPTH,ok,
+25,50,3,7,QPTH,ok,
+25,50,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,8,SCQPTH,ok,
+25,50,3,8,QPTH,ok,
+25,50,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,3,9,SCQPTH,ok,
+25,50,3,9,QPTH,ok,
+25,50,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,0,SCQPTH,ok,
+25,50,5,0,QPTH,ok,
+25,50,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,1,SCQPTH,ok,
+25,50,5,1,QPTH,ok,
+25,50,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,2,SCQPTH,ok,
+25,50,5,2,QPTH,ok,
+25,50,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,3,SCQPTH,ok,
+25,50,5,3,QPTH,ok,
+25,50,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,4,SCQPTH,ok,
+25,50,5,4,QPTH,ok,
+25,50,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,5,SCQPTH,ok,
+25,50,5,5,QPTH,ok,
+25,50,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,6,SCQPTH,ok,
+25,50,5,6,QPTH,ok,
+25,50,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,7,SCQPTH,ok,
+25,50,5,7,QPTH,ok,
+25,50,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,8,SCQPTH,ok,
+25,50,5,8,QPTH,ok,
+25,50,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+25,50,5,9,SCQPTH,ok,
+25,50,5,9,QPTH,ok,
+25,50,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,0,SCQPTH,ok,
+50,50,3,0,QPTH,ok,
+50,50,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,1,SCQPTH,ok,
+50,50,3,1,QPTH,ok,
+50,50,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,2,SCQPTH,ok,
+50,50,3,2,QPTH,ok,
+50,50,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,3,SCQPTH,ok,
+50,50,3,3,QPTH,ok,
+50,50,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,4,SCQPTH,ok,
+50,50,3,4,QPTH,ok,
+50,50,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,5,SCQPTH,ok,
+50,50,3,5,QPTH,ok,
+50,50,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,6,SCQPTH,ok,
+50,50,3,6,QPTH,ok,
+50,50,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,7,SCQPTH,ok,
+50,50,3,7,QPTH,ok,
+50,50,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,8,SCQPTH,ok,
+50,50,3,8,QPTH,ok,
+50,50,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,3,9,SCQPTH,ok,
+50,50,3,9,QPTH,ok,
+50,50,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,0,SCQPTH,ok,
+50,50,5,0,QPTH,ok,
+50,50,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,1,SCQPTH,ok,
+50,50,5,1,QPTH,ok,
+50,50,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,2,SCQPTH,ok,
+50,50,5,2,QPTH,ok,
+50,50,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,3,SCQPTH,ok,
+50,50,5,3,QPTH,ok,
+50,50,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,4,SCQPTH,ok,
+50,50,5,4,QPTH,ok,
+50,50,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,5,SCQPTH,ok,
+50,50,5,5,QPTH,ok,
+50,50,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,6,SCQPTH,ok,
+50,50,5,6,QPTH,ok,
+50,50,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,7,SCQPTH,ok,
+50,50,5,7,QPTH,ok,
+50,50,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,8,SCQPTH,ok,
+50,50,5,8,QPTH,ok,
+50,50,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,50,5,9,SCQPTH,ok,
+50,50,5,9,QPTH,ok,
+50,50,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,0,SCQPTH,ok,
+50,100,3,0,QPTH,ok,
+50,100,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,1,SCQPTH,ok,
+50,100,3,1,QPTH,ok,
+50,100,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,2,SCQPTH,ok,
+50,100,3,2,QPTH,ok,
+50,100,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,3,SCQPTH,ok,
+50,100,3,3,QPTH,ok,
+50,100,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,4,SCQPTH,ok,
+50,100,3,4,QPTH,ok,
+50,100,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,5,SCQPTH,ok,
+50,100,3,5,QPTH,ok,
+50,100,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,6,SCQPTH,ok,
+50,100,3,6,QPTH,ok,
+50,100,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,7,SCQPTH,ok,
+50,100,3,7,QPTH,ok,
+50,100,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,8,SCQPTH,ok,
+50,100,3,8,QPTH,ok,
+50,100,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,3,9,SCQPTH,ok,
+50,100,3,9,QPTH,ok,
+50,100,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,0,SCQPTH,ok,
+50,100,5,0,QPTH,ok,
+50,100,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,1,SCQPTH,ok,
+50,100,5,1,QPTH,ok,
+50,100,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,2,SCQPTH,ok,
+50,100,5,2,QPTH,ok,
+50,100,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,3,SCQPTH,ok,
+50,100,5,3,QPTH,ok,
+50,100,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,4,SCQPTH,ok,
+50,100,5,4,QPTH,ok,
+50,100,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,5,SCQPTH,ok,
+50,100,5,5,QPTH,ok,
+50,100,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,6,SCQPTH,ok,
+50,100,5,6,QPTH,ok,
+50,100,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,7,SCQPTH,ok,
+50,100,5,7,QPTH,ok,
+50,100,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,8,SCQPTH,ok,
+50,100,5,8,QPTH,ok,
+50,100,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+50,100,5,9,SCQPTH,ok,
+50,100,5,9,QPTH,ok,
+50,100,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,0,SCQPTH,ok,
+100,100,3,0,QPTH,ok,
+100,100,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,1,SCQPTH,ok,
+100,100,3,1,QPTH,ok,
+100,100,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,2,SCQPTH,ok,
+100,100,3,2,QPTH,ok,
+100,100,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,3,SCQPTH,ok,
+100,100,3,3,QPTH,ok,
+100,100,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,4,SCQPTH,ok,
+100,100,3,4,QPTH,ok,
+100,100,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,5,SCQPTH,ok,
+100,100,3,5,QPTH,ok,
+100,100,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,6,SCQPTH,ok,
+100,100,3,6,QPTH,ok,
+100,100,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,7,SCQPTH,ok,
+100,100,3,7,QPTH,ok,
+100,100,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,8,SCQPTH,ok,
+100,100,3,8,QPTH,ok,
+100,100,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,3,9,SCQPTH,ok,
+100,100,3,9,QPTH,ok,
+100,100,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,0,SCQPTH,ok,
+100,100,5,0,QPTH,ok,
+100,100,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,1,SCQPTH,ok,
+100,100,5,1,QPTH,ok,
+100,100,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,2,SCQPTH,ok,
+100,100,5,2,QPTH,ok,
+100,100,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,3,SCQPTH,ok,
+100,100,5,3,QPTH,ok,
+100,100,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,4,SCQPTH,ok,
+100,100,5,4,QPTH,ok,
+100,100,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,5,SCQPTH,ok,
+100,100,5,5,QPTH,ok,
+100,100,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,6,SCQPTH,ok,
+100,100,5,6,QPTH,ok,
+100,100,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,7,SCQPTH,ok,
+100,100,5,7,QPTH,ok,
+100,100,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,8,SCQPTH,ok,
+100,100,5,8,QPTH,ok,
+100,100,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,100,5,9,SCQPTH,ok,
+100,100,5,9,QPTH,ok,
+100,100,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,0,SCQPTH,ok,
+100,200,3,0,QPTH,ok,
+100,200,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,1,SCQPTH,ok,
+100,200,3,1,QPTH,ok,
+100,200,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,2,SCQPTH,ok,
+100,200,3,2,QPTH,ok,
+100,200,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,3,SCQPTH,ok,
+100,200,3,3,QPTH,ok,
+100,200,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,4,SCQPTH,ok,
+100,200,3,4,QPTH,ok,
+100,200,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,5,SCQPTH,ok,
+100,200,3,5,QPTH,ok,
+100,200,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,6,SCQPTH,ok,
+100,200,3,6,QPTH,ok,
+100,200,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,7,SCQPTH,ok,
+100,200,3,7,QPTH,ok,
+100,200,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,8,SCQPTH,ok,
+100,200,3,8,QPTH,ok,
+100,200,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,3,9,SCQPTH,ok,
+100,200,3,9,QPTH,ok,
+100,200,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,0,SCQPTH,ok,
+100,200,5,0,QPTH,ok,
+100,200,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,1,SCQPTH,ok,
+100,200,5,1,QPTH,ok,
+100,200,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,2,SCQPTH,ok,
+100,200,5,2,QPTH,ok,
+100,200,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,3,SCQPTH,ok,
+100,200,5,3,QPTH,ok,
+100,200,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,4,SCQPTH,ok,
+100,200,5,4,QPTH,ok,
+100,200,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,5,SCQPTH,ok,
+100,200,5,5,QPTH,ok,
+100,200,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,6,SCQPTH,ok,
+100,200,5,6,QPTH,ok,
+100,200,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,7,SCQPTH,ok,
+100,200,5,7,QPTH,ok,
+100,200,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,8,SCQPTH,ok,
+100,200,5,8,QPTH,ok,
+100,200,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+100,200,5,9,SCQPTH,ok,
+100,200,5,9,QPTH,ok,
+100,200,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,0,SCQPTH,ok,
+250,250,3,0,QPTH,ok,
+250,250,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,1,SCQPTH,ok,
+250,250,3,1,QPTH,ok,
+250,250,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,2,SCQPTH,ok,
+250,250,3,2,QPTH,ok,
+250,250,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,3,SCQPTH,ok,
+250,250,3,3,QPTH,ok,
+250,250,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,4,SCQPTH,ok,
+250,250,3,4,QPTH,ok,
+250,250,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,5,SCQPTH,ok,
+250,250,3,5,QPTH,ok,
+250,250,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,6,SCQPTH,ok,
+250,250,3,6,QPTH,ok,
+250,250,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,7,SCQPTH,ok,
+250,250,3,7,QPTH,ok,
+250,250,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,8,SCQPTH,ok,
+250,250,3,8,QPTH,ok,
+250,250,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,3,9,SCQPTH,ok,
+250,250,3,9,QPTH,ok,
+250,250,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,0,SCQPTH,ok,
+250,250,5,0,QPTH,ok,
+250,250,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,1,SCQPTH,ok,
+250,250,5,1,QPTH,ok,
+250,250,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,2,SCQPTH,ok,
+250,250,5,2,QPTH,ok,
+250,250,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,3,SCQPTH,ok,
+250,250,5,3,QPTH,ok,
+250,250,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,4,SCQPTH,ok,
+250,250,5,4,QPTH,ok,
+250,250,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,5,SCQPTH,ok,
+250,250,5,5,QPTH,ok,
+250,250,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,6,SCQPTH,ok,
+250,250,5,6,QPTH,ok,
+250,250,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,7,SCQPTH,ok,
+250,250,5,7,QPTH,ok,
+250,250,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,8,SCQPTH,ok,
+250,250,5,8,QPTH,ok,
+250,250,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,250,5,9,SCQPTH,ok,
+250,250,5,9,QPTH,ok,
+250,250,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,0,SCQPTH,ok,
+250,500,3,0,QPTH,ok,
+250,500,3,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,1,SCQPTH,ok,
+250,500,3,1,QPTH,ok,
+250,500,3,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,2,SCQPTH,ok,
+250,500,3,2,QPTH,ok,
+250,500,3,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,3,SCQPTH,ok,
+250,500,3,3,QPTH,ok,
+250,500,3,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,4,SCQPTH,ok,
+250,500,3,4,QPTH,ok,
+250,500,3,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,5,SCQPTH,ok,
+250,500,3,5,QPTH,ok,
+250,500,3,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,6,SCQPTH,ok,
+250,500,3,6,QPTH,ok,
+250,500,3,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,7,SCQPTH,ok,
+250,500,3,7,QPTH,ok,
+250,500,3,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,8,SCQPTH,ok,
+250,500,3,8,QPTH,ok,
+250,500,3,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,3,9,SCQPTH,ok,
+250,500,3,9,QPTH,ok,
+250,500,3,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,0,SCQPTH,ok,
+250,500,5,0,QPTH,ok,"torch.lu is deprecated in favor of torch.linalg.lu_factor / torch.linalg.lu_factor_ex and will be removed in a future PyTorch release. LU, pivots = torch.lu(A,  | torch.lu_solve is deprecated in favor of torch.linalg.lu_solveand will be removed in a future PyTorch release. Note that torch.linalg.lu_solve has its arguments"
+250,500,5,0,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,1,SCQPTH,ok,
+250,500,5,1,QPTH,ok,
+250,500,5,1,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,2,SCQPTH,ok,
+250,500,5,2,QPTH,ok,
+250,500,5,2,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,3,SCQPTH,ok,
+250,500,5,3,QPTH,ok,
+250,500,5,3,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,4,SCQPTH,ok,
+250,500,5,4,QPTH,ok,
+250,500,5,4,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,5,SCQPTH,ok,
+250,500,5,5,QPTH,ok,
+250,500,5,5,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,6,SCQPTH,ok,
+250,500,5,6,QPTH,ok,
+250,500,5,6,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,7,SCQPTH,ok,
+250,500,5,7,QPTH,ok,
+250,500,5,7,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,8,SCQPTH,ok,
+250,500,5,8,QPTH,ok,
+250,500,5,8,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+250,500,5,9,SCQPTH,ok,
+250,500,5,9,QPTH,ok,
+250,500,5,9,CVXPYLayers,ok,distutils Version classes are deprecated. Use packaging.version instead.
+500,500,3,0,SCQPTH,ok,
+500,500,3,0,QPTH,ok,"torch.lu is deprecated in favor of torch.linalg.lu_factor / torch.linalg.lu_factor_ex and will be removed in a future PyTorch release. LU, pivots = torch.lu(A,  | torch.lu_solve is deprecated in favor of torch.linalg.lu_solveand will be removed in a future PyTorch release. Note that torch.linalg.lu_solve has its arguments"
+500,500,3,0,CVXPYLayers,memory_guard,
+500,500,3,1,SCQPTH,ok,
+500,500,3,1,QPTH,ok,
+500,500,3,1,CVXPYLayers,memory_guard,
+500,500,3,2,SCQPTH,ok,
+500,500,3,2,QPTH,ok,
+500,500,3,2,CVXPYLayers,memory_guard,
+500,500,3,3,SCQPTH,ok,
+500,500,3,3,QPTH,ok,
+500,500,3,3,CVXPYLayers,memory_guard,
+500,500,3,4,SCQPTH,ok,
+500,500,3,4,QPTH,ok,
+500,500,3,4,CVXPYLayers,memory_guard,
+500,500,3,5,SCQPTH,ok,
+500,500,3,5,QPTH,ok,
+500,500,3,5,CVXPYLayers,memory_guard,
+500,500,3,6,SCQPTH,ok,
+500,500,3,6,QPTH,ok,
+500,500,3,6,CVXPYLayers,memory_guard,
+500,500,3,7,SCQPTH,ok,
+500,500,3,7,QPTH,ok,
+500,500,3,7,CVXPYLayers,memory_guard,
+500,500,3,8,SCQPTH,ok,
+500,500,3,8,QPTH,ok,
+500,500,3,8,CVXPYLayers,memory_guard,
+500,500,3,9,SCQPTH,ok,
+500,500,3,9,QPTH,ok,
+500,500,3,9,CVXPYLayers,memory_guard,
+500,500,5,0,SCQPTH,ok,
+500,500,5,0,QPTH,ok,
+500,500,5,0,CVXPYLayers,memory_guard,
+500,500,5,1,SCQPTH,ok,
+500,500,5,1,QPTH,ok,
+500,500,5,1,CVXPYLayers,memory_guard,
+500,500,5,2,SCQPTH,ok,
+500,500,5,2,QPTH,ok,
+500,500,5,2,CVXPYLayers,memory_guard,
+500,500,5,3,SCQPTH,ok,
+500,500,5,3,QPTH,ok,
+500,500,5,3,CVXPYLayers,memory_guard,
+500,500,5,4,SCQPTH,ok,
+500,500,5,4,QPTH,ok,
+500,500,5,4,CVXPYLayers,memory_guard,
+500,500,5,5,SCQPTH,ok,
+500,500,5,5,QPTH,ok,
+500,500,5,5,CVXPYLayers,memory_guard,
+500,500,5,6,SCQPTH,ok,
+500,500,5,6,QPTH,ok,
+500,500,5,6,CVXPYLayers,memory_guard,
+500,500,5,7,SCQPTH,ok,
+500,500,5,7,QPTH,ok,
+500,500,5,7,CVXPYLayers,memory_guard,
+500,500,5,8,SCQPTH,ok,
+500,500,5,8,QPTH,ok,
+500,500,5,8,CVXPYLayers,memory_guard,
+500,500,5,9,SCQPTH,ok,
+500,500,5,9,QPTH,ok,
+500,500,5,9,CVXPYLayers,memory_guard,
+500,1000,3,0,SCQPTH,ok,
+500,1000,3,0,QPTH,not_run,
+500,1000,3,0,CVXPYLayers,memory_guard,
+500,1000,3,1,SCQPTH,ok,
+500,1000,3,1,QPTH,not_run,
+500,1000,3,1,CVXPYLayers,memory_guard,
+500,1000,3,2,SCQPTH,ok,
+500,1000,3,2,QPTH,not_run,
+500,1000,3,2,CVXPYLayers,memory_guard,
+500,1000,3,3,SCQPTH,ok,
+500,1000,3,3,QPTH,not_run,
+500,1000,3,3,CVXPYLayers,memory_guard,
+500,1000,3,4,SCQPTH,ok,
+500,1000,3,4,QPTH,not_run,
+500,1000,3,4,CVXPYLayers,memory_guard,
+500,1000,3,5,SCQPTH,ok,
+500,1000,3,5,QPTH,not_run,
+500,1000,3,5,CVXPYLayers,memory_guard,
+500,1000,3,6,SCQPTH,ok,
+500,1000,3,6,QPTH,not_run,
+500,1000,3,6,CVXPYLayers,memory_guard,
+500,1000,3,7,SCQPTH,ok,
+500,1000,3,7,QPTH,not_run,
+500,1000,3,7,CVXPYLayers,memory_guard,
+500,1000,3,8,SCQPTH,ok,
+500,1000,3,8,QPTH,not_run,
+500,1000,3,8,CVXPYLayers,memory_guard,
+500,1000,3,9,SCQPTH,ok,
+500,1000,3,9,QPTH,not_run,
+500,1000,3,9,CVXPYLayers,memory_guard,
+500,1000,5,0,SCQPTH,ok,
+500,1000,5,0,QPTH,not_run,
+500,1000,5,0,CVXPYLayers,memory_guard,
+500,1000,5,1,SCQPTH,ok,
+500,1000,5,1,QPTH,not_run,
+500,1000,5,1,CVXPYLayers,memory_guard,
+500,1000,5,2,SCQPTH,ok,
+500,1000,5,2,QPTH,not_run,
+500,1000,5,2,CVXPYLayers,memory_guard,
+500,1000,5,3,SCQPTH,ok,
+500,1000,5,3,QPTH,not_run,
+500,1000,5,3,CVXPYLayers,memory_guard,
+500,1000,5,4,SCQPTH,ok,
+500,1000,5,4,QPTH,not_run,
+500,1000,5,4,CVXPYLayers,memory_guard,
+500,1000,5,5,SCQPTH,ok,
+500,1000,5,5,QPTH,not_run,
+500,1000,5,5,CVXPYLayers,memory_guard,
+500,1000,5,6,SCQPTH,ok,
+500,1000,5,6,QPTH,not_run,
+500,1000,5,6,CVXPYLayers,memory_guard,
+500,1000,5,7,SCQPTH,ok,
+500,1000,5,7,QPTH,not_run,
+500,1000,5,7,CVXPYLayers,memory_guard,
+500,1000,5,8,SCQPTH,ok,
+500,1000,5,8,QPTH,not_run,
+500,1000,5,8,CVXPYLayers,memory_guard,
+500,1000,5,9,SCQPTH,ok,
+500,1000,5,9,QPTH,not_run,
+500,1000,5,9,CVXPYLayers,memory_guard,
+740,740,3,0,SCQPTH,ok,
+740,740,3,0,QPTH,ok,"torch.lu is deprecated in favor of torch.linalg.lu_factor / torch.linalg.lu_factor_ex and will be removed in a future PyTorch release. LU, pivots = torch.lu(A,  | torch.lu_solve is deprecated in favor of torch.linalg.lu_solveand will be removed in a future PyTorch release. Note that torch.linalg.lu_solve has its arguments"
+740,740,3,1,SCQPTH,ok,
+740,740,3,1,QPTH,ok,
+740,740,3,2,SCQPTH,ok,
+740,740,3,2,QPTH,ok,
+740,740,3,3,SCQPTH,ok,
+740,740,3,3,QPTH,ok,
+740,740,3,4,SCQPTH,ok,
+740,740,3,4,QPTH,ok,
+740,740,3,5,SCQPTH,ok,
+740,740,3,5,QPTH,ok,
+740,740,3,6,SCQPTH,ok,
+740,740,3,6,QPTH,ok,
+740,740,3,7,SCQPTH,ok,
+740,740,3,7,QPTH,ok,
+740,740,3,8,SCQPTH,ok,
+740,740,3,8,QPTH,ok,
+740,740,3,9,SCQPTH,ok,
+740,740,3,9,QPTH,ok,
+740,740,5,0,SCQPTH,ok,
+740,740,5,0,QPTH,ok,
+740,740,5,1,SCQPTH,ok,
+740,740,5,1,QPTH,ok,
+740,740,5,2,SCQPTH,ok,
+740,740,5,2,QPTH,ok,
+740,740,5,3,SCQPTH,ok,
+740,740,5,3,QPTH,ok,
+740,740,5,4,SCQPTH,ok,
+740,740,5,4,QPTH,ok,
+740,740,5,5,SCQPTH,ok,
+740,740,5,5,QPTH,ok,
+740,740,5,6,SCQPTH,ok,
+740,740,5,6,QPTH,ok,
+740,740,5,7,SCQPTH,ok,
+740,740,5,7,QPTH,ok,
+740,740,5,8,SCQPTH,ok,
+740,740,5,8,QPTH,ok,
+740,740,5,9,SCQPTH,ok,
+740,740,5,9,QPTH,ok,
+740,1480,3,0,SCQPTH,ok,
+740,1480,3,0,QPTH,memory_guard,
+740,1480,3,1,SCQPTH,ok,
+740,1480,3,1,QPTH,memory_guard,
+740,1480,3,2,SCQPTH,ok,
+740,1480,3,2,QPTH,memory_guard,
+740,1480,3,3,SCQPTH,ok,
+740,1480,3,3,QPTH,memory_guard,
+740,1480,3,4,SCQPTH,ok,
+740,1480,3,4,QPTH,memory_guard,
+740,1480,3,5,SCQPTH,ok,
+740,1480,3,5,QPTH,memory_guard,
+740,1480,3,6,SCQPTH,ok,
+740,1480,3,6,QPTH,memory_guard,
+740,1480,3,7,SCQPTH,ok,
+740,1480,3,7,QPTH,memory_guard,
+740,1480,3,8,SCQPTH,ok,
+740,1480,3,8,QPTH,memory_guard,
+740,1480,3,9,SCQPTH,ok,
+740,1480,3,9,QPTH,memory_guard,
+740,1480,5,0,SCQPTH,ok,
+740,1480,5,0,QPTH,memory_guard,
+740,1480,5,1,SCQPTH,ok,
+740,1480,5,1,QPTH,memory_guard,
+740,1480,5,2,SCQPTH,ok,
+740,1480,5,2,QPTH,memory_guard,
+740,1480,5,3,SCQPTH,ok,
+740,1480,5,3,QPTH,memory_guard,
+740,1480,5,4,SCQPTH,ok,
+740,1480,5,4,QPTH,memory_guard,
+740,1480,5,5,SCQPTH,ok,
+740,1480,5,5,QPTH,memory_guard,
+740,1480,5,6,SCQPTH,ok,
+740,1480,5,6,QPTH,memory_guard,
+740,1480,5,7,SCQPTH,ok,
+740,1480,5,7,QPTH,memory_guard,
+740,1480,5,8,SCQPTH,ok,
+740,1480,5,8,QPTH,memory_guard,
+740,1480,5,9,SCQPTH,ok,
+740,1480,5,9,QPTH,memory_guard,
+1000,1000,3,0,SCQPTH,ok,
+1000,1000,3,0,QPTH,not_run,
+1000,1000,3,1,SCQPTH,ok,
+1000,1000,3,1,QPTH,not_run,
+1000,1000,3,2,SCQPTH,ok,
+1000,1000,3,2,QPTH,not_run,
+1000,1000,3,3,SCQPTH,ok,
+1000,1000,3,3,QPTH,not_run,
+1000,1000,3,4,SCQPTH,ok,
+1000,1000,3,4,QPTH,not_run,
+1000,1000,3,5,SCQPTH,ok,
+1000,1000,3,5,QPTH,not_run,
+1000,1000,3,6,SCQPTH,ok,
+1000,1000,3,6,QPTH,not_run,
+1000,1000,3,7,SCQPTH,ok,
+1000,1000,3,7,QPTH,not_run,
+1000,1000,3,8,SCQPTH,ok,
+1000,1000,3,8,QPTH,not_run,
+1000,1000,3,9,SCQPTH,ok,
+1000,1000,3,9,QPTH,not_run,
+1000,1000,5,0,SCQPTH,ok,
+1000,1000,5,0,QPTH,not_run,
+1000,1000,5,1,SCQPTH,ok,
+1000,1000,5,1,QPTH,not_run,
+1000,1000,5,2,SCQPTH,ok,
+1000,1000,5,2,QPTH,not_run,
+1000,1000,5,3,SCQPTH,ok,
+1000,1000,5,3,QPTH,not_run,
+1000,1000,5,4,SCQPTH,ok,
+1000,1000,5,4,QPTH,not_run,
+1000,1000,5,5,SCQPTH,ok,
+1000,1000,5,5,QPTH,not_run,
+1000,1000,5,6,SCQPTH,ok,
+1000,1000,5,6,QPTH,not_run,
+1000,1000,5,7,SCQPTH,ok,
+1000,1000,5,7,QPTH,not_run,
+1000,1000,5,8,SCQPTH,ok,
+1000,1000,5,8,QPTH,not_run,
+1000,1000,5,9,SCQPTH,ok,
+1000,1000,5,9,QPTH,not_run,
+1000,2000,3,0,SCQPTH,memory_guard,
+1000,2000,3,0,QPTH,memory_guard,
+1000,2000,3,1,SCQPTH,memory_guard,
+1000,2000,3,1,QPTH,memory_guard,
+1000,2000,3,2,SCQPTH,memory_guard,
+1000,2000,3,2,QPTH,memory_guard,
+1000,2000,3,3,SCQPTH,memory_guard,
+1000,2000,3,3,QPTH,memory_guard,
+1000,2000,3,4,SCQPTH,memory_guard,
+1000,2000,3,4,QPTH,memory_guard,
+1000,2000,3,5,SCQPTH,memory_guard,
+1000,2000,3,5,QPTH,memory_guard,
+1000,2000,3,6,SCQPTH,memory_guard,
+1000,2000,3,6,QPTH,memory_guard,
+1000,2000,3,7,SCQPTH,memory_guard,
+1000,2000,3,7,QPTH,memory_guard,
+1000,2000,3,8,SCQPTH,memory_guard,
+1000,2000,3,8,QPTH,memory_guard,
+1000,2000,3,9,SCQPTH,memory_guard,
+1000,2000,3,9,QPTH,memory_guard,
+1000,2000,5,0,SCQPTH,memory_guard,
+1000,2000,5,0,QPTH,memory_guard,
+1000,2000,5,1,SCQPTH,memory_guard,
+1000,2000,5,1,QPTH,memory_guard,
+1000,2000,5,2,SCQPTH,memory_guard,
+1000,2000,5,2,QPTH,memory_guard,
+1000,2000,5,3,SCQPTH,memory_guard,
+1000,2000,5,3,QPTH,memory_guard,
+1000,2000,5,4,SCQPTH,memory_guard,
+1000,2000,5,4,QPTH,memory_guard,
+1000,2000,5,5,SCQPTH,memory_guard,
+1000,2000,5,5,QPTH,memory_guard,
+1000,2000,5,6,SCQPTH,memory_guard,
+1000,2000,5,6,QPTH,memory_guard,
+1000,2000,5,7,SCQPTH,memory_guard,
+1000,2000,5,7,QPTH,memory_guard,
+1000,2000,5,8,SCQPTH,memory_guard,
+1000,2000,5,8,QPTH,memory_guard,
+1000,2000,5,9,SCQPTH,memory_guard,
+1000,2000,5,9,QPTH,memory_guard,
