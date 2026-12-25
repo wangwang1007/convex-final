@@ -2,7 +2,7 @@
 
 本项目复现 [SCQPTH 论文第 4.1 节](https://arxiv.org/abs/2308.08232) 的盒约束二次规划实验。我们在原求解器中加入 Anderson 加速（AA）和基于 KKT 条件的解精修，得到 **AA-KKT-SCQPTH**。我们关注两个问题。加速节省的时间能否覆盖精修开销？当各方法都要满足同一解误差上限时，谁更快？
 
-[项目首页](../README.md) · [AA 与 KKT 数学原理、验收条件和局限](METHOD.md) · [快速运行](#快速运行) · [原论文复现](RESULTS.md) · [四方法消融](joint/RESULTS.md) · [五算法对比](cross/RESULTS.md) · [等精度补充实验](equal/RESULTS.md)
+[项目首页](../README.md) · [理论推导](../THEORY.md) · [跨实验讨论](../DISCUSSION.md) · [AA 与 KKT 数学原理、验收条件和局限](METHOD.md) · [快速运行](#快速运行) · [原论文复现](RESULTS.md) · [四方法消融](joint/RESULTS.md) · [五算法对比](cross/RESULTS.md) · [等精度补充实验](equal/RESULTS.md)
 
 ## 主要结果
 
