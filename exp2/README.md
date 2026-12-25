@@ -2,7 +2,7 @@
 
 本项目复现 [SCQPTH 论文第 4.2 节](https://arxiv.org/abs/2308.08232) 的一般线性约束二次规划实验。我们研究两个问题。同批的其他问题会改变当前问题的 ADMM 参数吗？当约束矩阵秩亏时，前向解正确能保证反向梯度也正确吗？
 
-[快速运行](#快速运行) · [原论文复现](RESULTS.md) · [自适应调参](adaptive/RESULTS.md) · [梯度修正](gradient/RESULTS.md) · [四组消融](ablation/RESULTS.md) · [横向对比](cross/RESULTS.md) · [等精度实验](equal/RESULTS.md)
+[项目首页](../README.md) · [秩亏反例、伴随推导和适用条件](report/METHOD.md) · [快速运行](#快速运行) · [原论文复现](RESULTS.md) · [自适应调参](adaptive/RESULTS.md) · [梯度修正](gradient/RESULTS.md) · [四组消融](ablation/RESULTS.md) · [横向对比](cross/RESULTS.md) · [等精度实验](equal/RESULTS.md)
 
 ## 主要结果
 

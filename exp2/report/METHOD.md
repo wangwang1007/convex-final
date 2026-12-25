@@ -1,6 +1,6 @@
 # 实验二 · 约束矩阵的零空间与梯度修正
 
-[英文报告](Exp2_B.pdf) · [复现命令](../REPRODUCTION.md) · [原版复现与前向分析](../adaptive/analysis.md) · [方法文献](../REFERENCES.md)
+[项目首页](../../README.md) · [实验二](../README.md) · [英文报告](Exp2_B.pdf) · [复现命令](../REPRODUCTION.md) · [原版复现与前向分析](../adaptive/analysis.md) · [方法文献](../REFERENCES.md)
 
 SCQPTH 默认反向路径可能丢掉部分上游梯度。我们从二维反例出发，重新推导保留直接依赖的固定点导数，再把它化成只解活跃行的较小系统。前向误差可能导致活跃集选错，所以另加了候选解检查和失败重试。
 
@@ -29,6 +29,17 @@ $$
 
 左图把第二条约束改为作用于 $x_1+\delta x_2$，其中 $\delta$ 从 0 取到 1。解和活跃集始终不变。正的极小 $\delta$ 令 A 恢复满秩，但求逆仍可能非常敏感。右图采用种子 30–34 生成的问题。[反例数据](../gradient/counterexample.csv)
 
+### 为什么加正则项仍会漏掉方向
+
+将任意上游梯度正交分解为 $g=g_\parallel+g_0$，其中 $g_\parallel\in\mathrm{range}(A^\top)$，$g_0\in\ker A$。对任意 $\epsilon>0$，都有
+
+$$
+(A^\top A+\epsilon I)^{-1}g_0=\epsilon^{-1}g_0,\qquad
+A(A^\top A+\epsilon I)^{-1}g_0=0.
+$$
+
+因此默认路径无法区分 $g$ 和 $g_\parallel$。正则化可以让线性系统有解，但后续乘以 $A$ 仍会消去整个零空间分量。这也解释了为何缩小前向求解容差无法单独修复该问题。
+
 ## 2　从固定点重新求导
 
 固定点隐式求导可参见 [Blondel 等，2022](https://arxiv.org/pdf/2105.15183#page=3)。在稳定活跃集上求解约化系统已有 [BPQP](https://papers.neurips.cc/paper_files/paper/2024/file/8db12f7214d3a1a0c450ba751163e0fd-Paper-Conference.pdf#page=5) 与 [dQP](https://papers.neurips.cc/paper_files/paper/2025/file/9bd9aa8c2326b67321eb1f5f281ba618-Paper-Conference.pdf#page=6) 等工作。下面从 SCQPTH 的固定点出发，追踪显式项如何进入这个系统。
@@ -42,12 +53,30 @@ X(v,p)=H^{-1}\{-p+A^\top[2\Pi(v)-v]\},\qquad
 F(v,p)=AX(v,p)+v-\Pi(v).
 $$
 
-在 $v=F(v,p)$ 上求导。X 同时通过 v 和显式的 −p 依赖 p。保留两项可得
+### 2.1 保留显式依赖
+
+令 $g=\nabla_x\ell$ 为列向量，只扰动 $p$，记 $M=AH^{-1}A^\top$。沿任意方向 $\delta p$ 对 $x=X(v,p)$ 和 $v=F(v,p)$ 同时微分，得到
+
+$$
+\delta x=H^{-1}A^\top R\,\delta v-H^{-1}\delta p,\qquad
+(D-MR)\delta v=-AH^{-1}\delta p.
+$$
+
+将第一式左乘 $g^\top$。第一项里的 $\delta v$ 需要通过固定点方程消去，第二项 $-g^\top H^{-1}\delta p$ 则直接进入损失变化。令 $t$ 满足 $(D-MR)^\top t=RAH^{-1}g$，利用 $D,R,M$ 的对称性，有
+
+$$
+\delta\ell=t^\top(D-MR)\delta v-g^\top H^{-1}\delta p
+=-(g+A^\top t)^\top H^{-1}\delta p.
+$$
+
+因此只需解一次伴随系统，即可同时得到对 $p$ 所有分量的梯度。
 
 $$
 (D-RAH^{-1}A^\top)t=RAH^{-1}g,\qquad
 d=\nabla_p\ell=-H^{-1}(g+A^\top t).
 $$
+
+### 2.2 从全部约束缩减到活跃行
 
 把第二式代回，有 $Dt=-RAd$。对活跃行得到 $Bd=0$，B 为活跃子矩阵。对非活跃行有 $t_i=-A_i d$。消去这些行可得
 
@@ -55,9 +84,32 @@ $$
 Qd+B^\top w=-g,\qquad Bd=0,\qquad w=t_{\mathrm{active}}.
 $$
 
-这个系统只要求 B 满行秩。若 $g\ne 0$ 且 $Ag=0$，则 $g\in\ker B$。假如正确导数 $d=0$，第一式将要求 $g\in\mathrm{range}(B^\top)$。这两个正交子空间的交集只有 0，与假设冲突。**所以原版在这些方向输出的零梯度确实会出错。**
+具体地，将非活跃行记为 $N$，则 $H=Q+B^\top B+N^\top N$。在 $Hd=-g-A^\top t$ 中，$B^\top Bd=0$，而 $t_{\rm inactive}=-Nd$ 恰好消去 $N^\top Nd$。
 
-令非活跃位置的 $w_i=0$，用有符号乘子 y 表示下界为负、上界为正。对 KKT 条件作全微分即得
+**为什么紧凑系统可解？** 在 $Q\succ0$ 且 $B$ 满行秩时，$S=BQ^{-1}B^\top$ 正定，因为对任意非零向量 $a$，都有 $a^\top Sa=\|Q^{-1/2}B^\top a\|_2^2>0$。消去 $d$ 即可求得
+
+$$
+Sw=-BQ^{-1}g,\qquad d=-Q^{-1}(g+B^\top w).
+$$
+
+没有活跃行时直接取 $d=-Q^{-1}g$。整个过程无需构造 $(A^\top A)^{-1}$。
+
+若 $g\ne 0$ 且 $Ag=0$，则 $g\in\ker B$。假如正确导数 $d=0$，第一式将要求 $g\in\mathrm{range}(B^\top)$。这两个正交子空间的交集只有 0，与假设冲突。**所以原版在这些方向输出的零梯度确实会出错。**
+
+### 2.3 其他输入的导数
+
+记活跃边界值为 $b$，有符号乘子 $y_B$ 下界为负、上界为正。在同一个活跃面上，$Qx+p+B^\top y_B=0$ 且 $Bx=b$。将这两个条件微分，得到
+
+$$
+\begin{bmatrix} Q & B^\top \\ B & 0 \end{bmatrix}
+\begin{bmatrix}\delta x\\ \delta y_B\end{bmatrix}
+=\begin{bmatrix}
+-(\delta Q)x-\delta p-(\delta B)^\top y_B\\
+\delta b-(\delta B)x
+\end{bmatrix}.
+$$
+
+左乘 $(d^\top,w^\top)$，利用伴随方程，左侧等于 $-g^\top\delta x$。将 $w$ 和 $y_B$ 在非活跃位置补零，限制 $\delta Q$ 对称，按各扰动项收集系数即得
 
 $$
 \nabla_Q\ell=\tfrac12(dx^\top+xd^\top),\quad
@@ -99,6 +151,16 @@ $$
 固定逐题前向配置后，紧凑反向比默认反向少用 64.1% 的反向时间。前向加反向分别用时 1.753 和 1.934 秒。换用整批调参搭配紧凑反向，总耗时为 1.706 秒。250 维补测的 192 道题均满列秩，无法用来评估秩亏时的修正效果。[横评](../cross/confirmation_summary.csv) · [三轮反向单测](../gradient/backward_sum.csv)
 
 ## 5　什么时候会失败
+
+| 情况 | 能否直接使用推导 |
+|---|---|
+| $A$ 不满列秩，但 $B$ 满行秩且当前活跃面稳定 | 可以。固定点推导保留了目标对解的直接影响，紧凑系统只用活跃行。 |
+| $B$ 行相关 | Schur 补奇异，乘子可能不唯一。即使原始解唯一，也不能直接套用此处的逆矩阵公式。 |
+| 活跃乘子接近零，或非活跃松弛接近零 | 微小扰动可能切换活跃面。此处只给出固定活跃面上的局部导数。 |
+| 边界重合、无穷或间距过小 | 当前验证实现会拒绝。实验三的等式约束另行处理。 |
+| $Q$ 仅半正定 | 这里依赖 $Q^{-1}$ 和 Cholesky 分解，未覆盖这种情形。 |
+
+逐题调节 ADMM 罚参数只改变前向迭代。反向公式的正确性还取决于活跃集识别和上面的正则性条件。
 
 验证层分别返回上下界的导数。对重合或过近的两个边界，分开求导没有稳定的活跃面保证。当前实现先拒绝非有限边界以及 $u_i-l_i\le 10^{-10}$ 的输入，单独测试这些情形。
 

@@ -2,7 +2,7 @@
 
 本项目复现 [SCQPTH 论文第 4.1 节](https://arxiv.org/abs/2308.08232) 的盒约束二次规划实验。我们在原求解器中加入 Anderson 加速（AA）和基于 KKT 条件的解精修，得到 **AA-KKT-SCQPTH**。我们关注两个问题。加速节省的时间能否覆盖精修开销？当各方法都要满足同一解误差上限时，谁更快？
 
-[快速运行](#快速运行) · [原论文复现](RESULTS.md) · [四方法消融](joint/RESULTS.md) · [五算法对比](cross/RESULTS.md) · [等精度补充实验](equal/RESULTS.md)
+[项目首页](../README.md) · [AA 与 KKT 数学原理、验收条件和局限](METHOD.md) · [快速运行](#快速运行) · [原论文复现](RESULTS.md) · [四方法消融](joint/RESULTS.md) · [五算法对比](cross/RESULTS.md) · [等精度补充实验](equal/RESULTS.md)
 
 ## 主要结果
 
@@ -75,6 +75,6 @@ AA-KKT-SCQPTH         5.259e-10    3.867e-05    4.068e-05    2.953e-14
 ## 复现范围与来源
 
 - 正文组 `paper` 使用未缩放的边界。脚本组 `script` 把上下界除以维度 $n$。同维度、同种子的两组共享 $Q,p$。按正文选用 740 维，原图和官方脚本采用 750 维。CVXPYLayers 测至 500 维。
-- 主实验使用种子 0 至 9，等精度补充实验另用 10 至 14 做测试。结果限于该盒约束生成器、CPU 环境和指定损失函数，尚未验证一般线性约束或 GPU 性能。
+- 主实验使用种子 0 至 9，等精度补充实验另用 10 至 14 做测试。结果限于该盒约束生成器、CPU 环境和指定损失函数，本节未验证 GPU 性能。一般线性约束的独立实验见[实验三](../exp3/README.md)。
 - [原论文](https://arxiv.org/abs/2308.08232) · [作者实验代码](https://github.com/ipo-lab/scqpth_bench/tree/de33b9f958649bd4b62de710972188eba13d5234) · [SCQPTH](https://github.com/ipo-lab/scqpth/tree/863b73db1a2067520e0fb7b82d71d4dd5eb6e054) · [LQP](https://github.com/ipo-lab/lqp_py/tree/ac3065a51c0d95f3c9588b5f6919877dda7c7366)
 - 上游源码及其各自许可证保存在 [vendor](vendor)。课程项目的主要改动位于 `aa/`、`kkt/` 和 `joint/`，对照实验位于 `cross/` 和 `equal/`。
