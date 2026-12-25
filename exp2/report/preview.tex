@@ -1,0 +1,39 @@
+% Standalone preview of member B's section using the supplied course style.
+\documentclass{article}
+\IfFileExists{../../report_template/neurips_2026.sty}{%
+  \usepackage[preprint]{../../report_template/neurips_2026}%
+}{\usepackage[margin=1in]{geometry}}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,amsmath,amsfonts,graphicx}
+\usepackage[hidelinks]{hyperref}
+\title{SCQPTH under general linear constraints}
+\author{Experiment 2 \quad Member B}
+\date{}
+\newcommand{\expTwoPlots}{.}
+\newcommand{\expTwoStandalone}{1}
+\begin{document}
+\maketitle
+\section{Replication and sensitivity analysis}
+\input{report/report}
+\clearpage
+\section*{Additional results for Experiment 2}
+\noindent\includegraphics[width=.94\linewidth]{\expTwoPlots/ablation/controls.pdf}
+
+\smallskip
+\noindent\includegraphics[width=.94\linewidth]{\expTwoPlots/equal/verified.pdf}
+
+\smallskip
+\noindent\small The top panel uses seeds 20--24. The bottom panel uses a fresh
+set of seeds 50--54. Batch and local refer to the trigger rule. A common
+threshold and dual rescaling are used for the tuned methods.
+\smallskip
+\par\noindent\textbf{References}\par
+\footnotesize\raggedright
+\setlength{\parskip}{2pt}
+\noindent S. Boyd et al.\ (2011). \href{https://web.stanford.edu/~boyd/papers/admm_distr_stats.html}{Distributed optimization and statistical learning via the alternating direction method of multipliers}. Foundations and Trends in Machine Learning, 3(1), 1--122.\par
+\noindent A. Butler (2023). \href{https://arxiv.org/abs/2308.08232}{SCQPTH: An efficient differentiable splitting method for convex quadratic programming}. arXiv:2308.08232.\par
+\noindent C. Magoon et al.\ (2025). \href{https://papers.neurips.cc/paper_files/paper/2025/hash/9bd9aa8c2326b67321eb1f5f281ba618-Abstract-Conference.html}{Differentiation through black-box quadratic programming solvers}. NeurIPS.\par
+\noindent J. Pan et al.\ (2024). \href{https://papers.neurips.cc/paper_files/paper/2024/file/8db12f7214d3a1a0c450ba751163e0fd-Paper-Conference.pdf}{BPQP: A differentiable convex optimization framework for efficient end-to-end learning}. NeurIPS.\par
+\noindent B. Stellato et al.\ (2020). \href{https://web.stanford.edu/~boyd/papers/osqp.html}{OSQP: An operator splitting solver for quadratic programs}. Mathematical Programming Computation, 12, 637--672.
+\end{document}

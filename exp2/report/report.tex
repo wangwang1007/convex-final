@@ -1,0 +1,211 @@
+% Use \input{exp2/report/report} from the repository root.
+% Requires graphicx, booktabs, amsmath and amsfonts. See preview.tex for references.
+\subsection{General constraints: batch effects and missing gradient directions}
+\label{sec:exp2-sensitivity}
+\providecommand{\expTwoPlots}{exp2}
+
+\paragraph{Replication.}
+We replicated the general-constraint experiment in Butler (2023), Section 4.2.
+The problem minimizes $\frac12x^\top Qx+p^\top x$ subject to
+$l\le Ax\le u$. We used the released generator with $Q=L^\top L+0.01I$,
+a 50\% Bernoulli mask for $L$ and a 15\% mask for $A$ with empty rows
+redrawn. For $n=10,25,50,100,250$, $m=n,2n$, and tolerances $10^{-3}$
+and $10^{-5}$, we completed ten CPU batches of 32 QPs per cell for
+SCQPTH, QPTH and CVXPYLayers. Timings include the backward pass for
+$\ell=\mathbf{1}^\top x$. At $n=250$ and $10^{-3}$, doubling $m$
+increased the ratio of median QPTH time to SCQPTH time from 2.91 to 8.07.
+At $n=m=500$, SCQPTH and QPTH took 3.04 and 7.80 seconds at $10^{-3}$
+and 5.98 and 8.45 at $10^{-5}$. The paper reports 3.65 and 6.95,
+then 6.40 and 7.60 on different hardware. Of 880 runs, 740 finished,
+100 exceeded our memory policy and 40 were not run.
+SCQPTH was slower at $n=m=25$ and $10^{-5}$
+(177 versus 29 ms).
+
+\paragraph{Batch interference.}
+A single residual ratio outside $[1/\tau,\tau]$ in the released code
+can change the penalty of every unfinished QP. In 24 diagnostic batches,
+92 updates occurred in seven batches, all at $n=25$. Only previously
+converged instances triggered these updates. We selected the first
+affected index (12) at seed 0, $n=25,m=50$. Replacing 31 identical
+copies by the other original instances changed the target's primal
+residual at step 201 from $1.39\times10^{-6}$ to $0.730$, although its
+own ratio was within the threshold. Two of ten seeds exhibited a
+clear shift at that index and step. A local rule eliminated this effect
+at fixed iteration budgets. Its initialization,
+residual tests and linear solves depend only on that instance, so this
+independence follows by induction. The batch stopping time remains shared.
+
+\paragraph{Separating the effects.}
+Following the residual rule in Butler (2023, Sec.~2.3) and the
+factorization trade-off in Stellato et al.\ (2020, Sec.~5.2), we
+crossed local and batch triggers with full and selective LU updates.
+After exploring seeds 10--14 we fixed $\tau=2$ and rescaled the dual state
+by $\rho_{\rm old}/\rho_{\rm new}$ to preserve the multiplier, following
+scaled ADMM (Boyd et al., 2011). On seeds 20--24, the combined local
+configuration reduced cumulative time against released SCQPTH by 66.4\%
+at $10^{-5}$. A balanced follow-up used four cyclic orders per batch
+at the same threshold and rescaling. The local cached configuration
+refactorized 870 matrices versus 3,168 for the full batch rule, but
+took 2.125 versus 2.012 seconds. At matched solution accuracy it won
+only one of six jointly passing settings. The evidence supports
+isolation of penalty trajectories, without a consistent timing advantage
+over the similarly tuned control.
+
+\paragraph{A null-space counterexample.}
+Without identity augmentation, recovery after Eq.~(17) of Butler
+(2023) requires full column rank. The released code regularizes the
+inverse and passes the upstream gradient $g$ through
+$A(A^\top A+\epsilon I)^{-1}g$ before applying a projection mask
+in the default backward pass. For any nonzero $g\in\ker A$ this expression
+vanishes in exact arithmetic, for every $\epsilon>0$. Consider $Q=I_2$,
+$p=(-2,1)^\top$, two identical constraint rows $(1,0)$, lower bounds
+$(-3,-3)^\top$ and upper bounds $(0.5,2)^\top$. The unique solution is
+$(0.5,-1)^\top$ with one active row. Locally $x_2=-p_2$, so
+$\partial x_2/\partial p_2=-1$. The default backward returns zero.
+The upstream alternative KKT implementation and both derivations below
+recover $-1$. Dropping the inactive row gives a full-row-rank example.
+We confirmed the same discrepancy with the unmodified SCQPTH layer.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.98\linewidth]{\expTwoPlots/gradient/rank.pdf}
+  \caption{Left: changing only the inactive row to $(1,\delta)$ preserves
+  the optimum. Right: batches from seeds 30--34 at $10^{-5}$, split by the
+  column rank of the full matrix. Errors near $10^{-14}$ reflect
+  floating-point precision on stable active sets.}
+  \label{fig:exp2-rank}
+\end{figure}
+
+\paragraph{Retaining the direct derivative.}
+Write $H=Q+A^\top A$, $D=\Pi'(v)$, $R=2D-I$ with $\rho=1$ in the
+backward representation and $\Pi$ the interval projection. At the
+fixed point, $X(v)=H^{-1}[-p+A^\top(2\Pi(v)-v)]$ and
+$F(v)=AX(v)+v-\Pi(v)$. Instead of reconstructing $x$ from $Ax$,
+we retain the direct dependence of $X$ on $p$. The adjoint is
+\[
+ (D-RAH^{-1}A^\top)t=RAH^{-1}g,\qquad
+ d=\nabla_p\ell=-H^{-1}(g+A^\top t).
+\]
+Indeed, $(I-F_v)^\top t=X_v^\top g$ and the total derivative includes
+both $X_p^\top g$ and $F_p^\top t$. With a stable active set,
+$Dt=-RAd$. Thus $B d=0$ for the active rows $B$, and
+$t_i=-A_i d$ on inactive rows. Substitution gives the smaller system
+\[
+ Qd+B^\top w=-g,\qquad Bd=0,\qquad w=t_{\rm active}.
+\]
+This is the reduced active-set system also used for QP differentiation
+by Pan et al.\ (2024) and Magoon et al.\ (2025).
+For $Q\succ0$ and independent active rows this system is nonsingular
+even when $A$ lacks full column rank. If $0\ne g\in\ker A$, then
+$d=0$ would imply $g\in\mathrm{range}(B^\top)$, a contradiction.
+We solve via the Cholesky factors of $Q$ and $BQ^{-1}B^\top$.
+Extending $w$ by zeros, the remaining gradients are
+$\nabla_Q\ell=(dx^\top+xd^\top)/2$,
+$\nabla_A\ell=yd^\top+wx^\top$ and $-w_i$ on the corresponding
+active bound, with zero on inactive bounds. Here $y$ is the signed
+multiplier, positive for upper bounds.
+
+\paragraph{Gradient validation.}
+With identical forward states, we compared both adjoints with a
+null-space solve using active sets from polished OSQP solutions.
+Among 960 problems ($n=25,50,100$, $m=n,2n$, seeds 30--34), 89
+had rank-deficient $A$. On those instances, median relative
+$p$-gradient error decreased from $0.221$ to $7.39\times10^{-15}$.
+All inferred active sets matched at $10^{-5}$. The pooled relative
+$Q$-gradient error on the deficient subset was still $1.85\times10^{-5}$
+because $x$ is approximate. For 120 stable directional checks over all
+five inputs at tighter solution accuracy, maximum absolute disagreement
+with centered OSQP differences was below $3\times10^{-10}$.
+
+\paragraph{Checking the active set.}
+At $10^{-3}$ the compact method had relative $p$-gradient error above
+$10^{-5}$ in eight of 30 batches, peaking at 0.426. We therefore use
+the same Schur factors to solve for the candidate primal and signed
+multipliers on the proposed active set. We check strict signs, inactive
+slack, stationarity and the projected normal-cone residual. Failed
+instances are retried once with tighter ADMM tolerances. If a stable
+face cannot be verified, the layer raises an explicit error. This is
+a numerical safeguard under fixed margins, not a differentiability
+guarantee at a change of active set.
+
+\ifdefined\expTwoStandalone\clearpage\fi
+\paragraph{Cost of the backward pass.}
+Table~\ref{tab:exp2-backward} holds the local forward solution fixed
+and compares the released default, the separate KKT routine shipped in
+the repository, and our two adjoints. We used the same 30 batches for
+all four methods, without replacing any forward solution by the reference.
+Both revised paths differentiate the same locally affine solution map in
+$p$. In this comparison, the compact adjoint reduced backward time by
+64.1\%. Total time fell from 1.934 to 1.753 seconds. The same compact
+adjoint paired with batch updates took 1.706 seconds overall.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Backward time summed over 30 batches at $10^{-5}$ on seeds
+  30--34. Relative errors are medians of batch norms divided by reference
+  norms. For $Q$ we consider symmetric perturbations.}
+  \label{tab:exp2-backward}
+  \begin{tabular}{lrrr}
+  \toprule
+  Backward implementation & Seconds & $p$ error & $Q$ error\\
+  \midrule
+  Released default & 0.340 & $7.08\times10^{-3}$ & $6.50\times10^{-3}$\\
+  Released alternative KKT & 0.708 & $7.95\times10^{-6}$ & $1.54\times10^{-5}$\\
+  Direct fixed point & 0.242 & $2.23\times10^{-15}$ & $6.55\times10^{-6}$\\
+  Compact active system & 0.122 & $1.74\times10^{-14}$ & $6.55\times10^{-6}$\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Verification protocol.}
+For candidate active bounds $Bx=b$, we compute the signed multipliers
+from $(BQ^{-1}B^\top)y_B=-b-BQ^{-1}p$ and recover
+$x=-Q^{-1}(p+B^\top y_B)$. We require normalized inactive slack
+and correctly signed active multiplier magnitudes above $10^{-9}$.
+Relative stationarity and the scaled residual of $Ax=\Pi(Ax+y)$
+must be at most $10^{-9}$. The same factors are saved for the
+backward right-hand side. If a factorization fails, we retry the
+batch. Otherwise we retry only failed instances at $10^{-10}$.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Fresh seeds 50--54. A batch passes if all 32 relative solution
+  errors are at most $10^{-5}$. The last column is the maximum over 30
+  batchwise relative gradient errors. Times include failed accuracy
+  attempts, verification, retries and differentiation.}
+  \label{tab:exp2-confirm}
+  \begin{tabular}{lrrr}
+  \toprule
+  Method & Batches passed & Total seconds & Worst $p$-gradient error\\
+  \midrule
+  Released SCQPTH & 22/30 & 8.877 & $2.32\times10^{-1}$\\
+  Tuned batch, original backward & 23/30 & 2.319 & $2.32\times10^{-1}$\\
+  Tuned local, original backward & 29/30 & 2.596 & $2.32\times10^{-1}$\\
+  Verified batch & 30/30 & 1.631 & $3.88\times10^{-14}$\\
+  Verified local & 30/30 & 1.619 & $3.88\times10^{-14}$\\
+  \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Interpretation.}
+In Table~\ref{tab:exp2-confirm}, the first three methods use tolerances
+calibrated on seeds 0 and 1.
+Both verified variants start at $10^{-3}$ and reuse the checked forward
+factors in the backward pass. The local variant retried ten of 960
+instances in nine batches. Only three of six settings passed for both
+the released and verified local solvers. We do not interpret the ratio
+of aggregate times as an equal-accuracy speedup. The two verified
+variants had similar times. The contribution is the diagnosis of
+gradient loss, its fixed-point correction and the evaluation of a
+checked implementation using standard active-set linear algebra.
+
+\paragraph{Scope.}
+These experiments use synthetic, strictly convex QPs with finite,
+separated bounds. The two constraint counts share $Q,p$ for a given
+dimension and seed. Times precede the added input check for invalid
+or coincident bounds.
+For $n=250$, a separate six-batch check of the compact path found
+no column-rank deficiencies among 192 problems. The largest relative
+$p$-gradient error across those batches was $7.06\times10^{-14}$.
+This larger check does not establish performance on singular active
+sets, real data, or arbitrary hardware.

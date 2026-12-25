@@ -1,0 +1,9 @@
+/.venv/
+/.python/
+/.cache/
+/.local/
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+/Exp2_B.zip
