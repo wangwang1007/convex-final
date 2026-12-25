@@ -15,7 +15,7 @@ $$
 
 把目标里第二个变量的线性系数记作 $p_2$，就有 $x_2^*=-p_2$。令损失为 $x_2^*$，**正确导数等于 −1**。
 
-[原论文第 3 节](https://arxiv.org/pdf/2308.08232#page=5) 在式 (17) 后用 $(A^\top A)^{-1}A^\top$ 从约束空间恢复解的变化，这一步需要 $A$ 满列秩。第 2 节讨论过增广单位阵对前向求解的影响。本实验沿用未做这种增广的输入，$Q\succ0$ 已保证前向矩阵可逆。[发布代码](../../exp1/vendor/scqpth/scqpth/scqpth.py#L445-L455) 给 $A^\top A$ 加了正则项，投影掩码之前的计算变为下式，其中 $g$ 为损失对解的梯度。
+[原论文第 3 节](https://arxiv.org/pdf/2308.08232#page=5) 在式 (17) 后用 $(A^\top A)^{-1}A^\top$ 从约束空间恢复解的变化，这一步需要 $A$ 满列秩。第 2 节讨论过增广单位阵对前向求解的影响。本实验沿用未做这种增广的输入，$Q\succ0$ 已保证前向矩阵可逆。[发布代码](../../exp1/vendor/scqpth/scqpth/scqpth.py#L442-L455) 给 $A^\top A$ 加了正则项，投影掩码之前的计算变为下式，其中 $g$ 为损失对解的梯度。
 
 $$
 A(A^\top A+\epsilon I)^{-1}g.
@@ -42,7 +42,7 @@ $$
 
 ## 2　从固定点重新求导
 
-固定点隐式求导可参见 [Blondel 等，2022](https://arxiv.org/pdf/2105.15183#page=3)。在稳定活跃集上求解约化系统已有 [BPQP](https://papers.neurips.cc/paper_files/paper/2024/file/8db12f7214d3a1a0c450ba751163e0fd-Paper-Conference.pdf#page=5) 与 [dQP](https://papers.neurips.cc/paper_files/paper/2025/file/9bd9aa8c2326b67321eb1f5f281ba618-Paper-Conference.pdf#page=6) 等工作。下面从 SCQPTH 的固定点出发，追踪显式项如何进入这个系统。
+Blondel 等（2022）在第 2.1 节给出隐式求导框架。预印本[第 3 页](https://arxiv.org/pdf/2105.15183#page=3)推导雅可比方程，[第 4 页](https://arxiv.org/pdf/2105.15183#page=4)解释如何通过伴随求解计算向量雅可比积。在稳定活跃集上求解约化系统已有 [BPQP](https://papers.neurips.cc/paper_files/paper/2024/file/8db12f7214d3a1a0c450ba751163e0fd-Paper-Conference.pdf#page=5) 与 [dQP](https://papers.neurips.cc/paper_files/paper/2025/file/9bd9aa8c2326b67321eb1f5f281ba618-Paper-Conference.pdf#page=6) 等工作。下面从 SCQPTH 的固定点出发，追踪显式项如何进入这个系统。
 
 **条件**　Q 对称正定。活跃约束行独立，活跃乘子符号严格，其他约束留有正松弛。导数描述活跃集不变时的局部最优解映射。反向使用原坐标、$\rho=1$ 的等价固定点。
 

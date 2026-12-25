@@ -19,13 +19,15 @@
 
 ## 2. 实验设计和指标
 
+[论文第 4.3 节](https://arxiv.org/pdf/2308.08232#page=11)规定问题规模、特征维度、样本量、批量及默认容差。下面的学习率和每轮抽样方式依据作者仓库的固定版本。独立测试遗憾与 `1e-5` 对照由本项目增加，实际种子数见[覆盖表](../REPRODUCTION.md#查看已有数据)。
+
 - **问题规模**　$n=100$，$m \in \{100, 200, 500\}$（即 $1n, 2n, 5n$）。$Q = L^\top L + 0.01I$（$L$ 的非零概率为 0.50），$A \in \mathbb{R}^{m\times n}$（非零概率 0.15），$l \sim U(-1,0)$，$u \sim U(0,1)$。
-- **训练**　五维特征 $w$ 通过 $p=(\theta^*)^\top w$ 生成真实线性项。用双精度 `Linear(5,100)` 预测 $\hat p$，求解得到 $\hat x$，再按真实 $p$ 评价。SGD 学习率为 0.005。同一设置的各方法共享初始权重和抽样顺序。
-- **更新次数**　从 128 个训练样本有放回地抽取 32 个做一次更新，重复 100 次。代码与图中的 `epoch` 在此任务中表示一次更新，每次只抽取一批。[训练循环](run_exp3.py#L187-L224) · [抽样代码](run_exp3.py#L340-L345)
+- **训练**　五维特征 $w$ 通过 $p=(\theta^*)^\top w$ 生成真实线性项。用双精度 `Linear(5,100)` 预测 $\hat p$，求解得到 $\hat x$，再按真实 $p$ 评价。SGD 学习率为 0.005，见作者脚本的[超参数](https://github.com/ipo-lab/scqpth_bench/blob/de33b9f958649bd4b62de710972188eba13d5234/experiments/experiment_3.py#L14-L22)与[模型和优化器](https://github.com/ipo-lab/scqpth_bench/blob/de33b9f958649bd4b62de710972188eba13d5234/experiments/experiment_3.py#L65-L66)。同一设置的各方法共享初始权重和抽样顺序。
+- **更新次数**　从 128 个训练样本有放回地抽取 32 个做一次更新，重复 100 次。代码与图中的 `epoch` 在此任务中表示一次更新，每次只抽取一批。[作者抽样代码](https://github.com/ipo-lab/scqpth_bench/blob/de33b9f958649bd4b62de710972188eba13d5234/experiments/experiment_3.py#L69-L72) · [本组训练循环](run_exp3.py#L187-L224) · [本组抽样代码](run_exp3.py#L340-L345)
 - **计时**　每个试次累计 QP 层前向和 `loss.backward()` 的秒数，精修已包含在前向内。特征预测、损失计算、优化器更新、测试与参考解求解均在计时外。各时间列分别跨种子取中位数，分项中位数之和可能与合计中位数不同。
 - **环境**　Windows 11，Intel Core i7-12700H，Python 3.11.7，PyTorch 2.7.0+cu128，CPU 双精度，每个进程将 PyTorch 计算线程数设为 1。不同进程可能并发。详见[环境与负载说明](../REPRODUCTION.md)。
 
-记 $f_i(x)=\tfrac12 x^\top Q_i x+p_i^\top x$。**末批训练损失**是最后一次参数更新前该批 32 道题的目标和 $\sum_{i\in B} f_i(\hat x_i)$，表中跨种子取均值，可以为负。**测试相对遗憾**使用另一个随机流生成的 32 道独立测试题，与训练集共享 $\theta^*$。令 $J$ 为训练结束后在这些题上的真实目标和，$J^*$ 为 Clarabel 用真实 $p$ 求得的参考目标和（容差 $10^{-12}$），则
+记 $f_i(x)=\tfrac12 x^\top Q_i x+p_i^\top x$。**末批训练损失**是最后一次参数更新前该批 32 道题的目标和 $\sum_{i\in B} f_i(\hat x_i)$，表中跨种子取均值，可以为负。**测试相对遗憾**使用另一个随机流生成的 32 道独立测试题，与训练集共享 $\theta^*$。令 $J$ 为训练结束后在这些题上的真实目标和，$J^*$ 为 [Clarabel](../REPRODUCTION.md#参考解与源码标注) 用真实 $p$ 求得的参考目标和（容差 $10^{-12}$），则
 
 $$
 \mathrm{test\_rel\_regret}=\frac{J-J^*}{\max(|J^*|,10^{-12})}.

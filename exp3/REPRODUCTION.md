@@ -14,6 +14,17 @@
 
 原实验在 Windows 多线程批量 LU 分解时观察到数值异常，因此选择单线程。QPTH 使用[项目内兼容处理](solver/qpth_compat.py)，当分解状态或主元异常时会正则化后重试。合成任务的 SCQPTH 基线使用[本组的一般约束实现](repro/run_exp3.py#L139-L149)，关闭 AA 和精修。实验一、二的 PyTorch 和 QPTH 版本不同，不能把各目录的秒数直接相除。
 
+## 参考解与源码标注
+
+**实验三的参考求解器是 Clarabel。** 两个任务均调用 [`clarabel_solve_qp`](solver/aa_kkt_solver.py#L671-L719)。函数将绝对间隙、相对间隙和可行性容差设为传入值，再调用 `clarabel.DefaultSolver`。[Goulart 与 Chen 的期刊论文](https://doi.org/10.1007/s12532-026-00320-7)与[官方引用指南所列的预印本](https://arxiv.org/abs/2405.12762)描述了该求解器。
+
+| 任务 | 源码中的旧标注 | 实际调用和用途 |
+|---|---|---|
+| 合成任务 | [文件头](repro/run_exp3.py#L14)和[测试段注释](repro/run_exp3.py#L260)写有 OSQP，函数名为 `osqp_optimal_objective` | [第 123–135 行](repro/run_exp3.py#L123-L135)调用 Clarabel，按真实线性项求各测试题的最优目标并求和。 |
+| 投资组合 | 函数名为 `osqp_solve_portfolio` | [第 170–176 行](portfolio/run_portfolio.py#L170-L176)调用 Clarabel，求[事后参考解及最小方差、两阶段基线](portfolio/run_portfolio.py#L461-L503)。 |
+
+两处均传入 `tol=1e-12`。旧注释和函数名保留在原始代码中。实验一、二使用 OSQP 的独立验证仍按各自记录引用。
+
 ## 查看已有数据
 
 | 任务 | 可直接核对的记录 | 覆盖范围 |

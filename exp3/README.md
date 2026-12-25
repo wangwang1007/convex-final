@@ -1,6 +1,6 @@
 # 实验三 · 从学习线性项到投资组合决策
 
-[项目首页](../README.md) · [理论推导](../THEORY.md) · [跨实验讨论](../DISCUSSION.md) · [核心算法推广](#核心算法推广) · [合成数据实验](repro/RESULTS.md) · [投资组合回测](portfolio/RESULTS.md) · [环境与运行](REPRODUCTION.md)
+[项目首页](../README.md) · [理论推导](../THEORY.md) · [跨实验讨论](../DISCUSSION.md) · [核心算法推广](#核心算法推广) · [合成数据实验](repro/RESULTS.md) · [投资组合回测](portfolio/RESULTS.md) · [环境与运行](REPRODUCTION.md) · [Clarabel 参考解与源码标注](REPRODUCTION.md#参考解与源码标注)
 
 当求解器嵌入神经网络后，求解误差会同时影响当前决策和模型更新。我们把[实验一的 AA 与 KKT 精修](../exp1/METHOD.md)推广到一般线性约束，先在论文第 4.3 节的学习任务中比较不同求解层，再用 49 个行业组合检验预算、持仓上限和板块约束。
 
